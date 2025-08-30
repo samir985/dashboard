@@ -1,0 +1,124 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    color: azure;
+}
+ul{
+    list-style: none;
+    position: relative;
+    height: 95%;
+}
+
+ul li a{
+    display: block;
+    text-decoration: none;
+    padding:  10px ;
+    margin:  10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    color: aliceblue;
+    
+
+}
+.menu{
+    width: 60px;
+    height: 100vh;
+    background-color: rgb(3, 1, 75); 
+    padding: 20px;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: 0.5s;
+}
+body{
+    background-color: #0f296b;
+    display: flex;
+}
+.log-out{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.profile{
+display: none;
+}
+ul li a:hover,.active ,.data-info .box:hover, td:hover{
+    background-color: rgba(255, 255, 255, 0.518);
+}
+.log-out a{
+    background-color: rgba(237, 6, 6, 0.849);
+
+}
+ul li a i {
+    font-size: 30px;
+}
+.menu:hover{
+    width:260px
+}
+.content{
+   
+    width:100%;
+    margin: 10px;
+
+}
+.title-info{
+    background-color: blue;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+.data-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.data-info .box{
+    background-color: #050e249f;
+    height: 150px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.data-info .box i{
+    font-size: 40px;
+}
+.data-info .box .data{
+    text-align: center;
+}
+.data-info .box .data span{
+    font-size: 30px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    
+}
+td,th{
+    background-color: black;
+    height: 40px;
+    border-radius: 8px;
+}
+th{
+    background-color: blue;
+}
+.price, .count{
+    padding: 6px;
+    border-radius: 6px;
+}
+.price{
+    background-color: green;
+}
+.count{
+    background-color: goldenrod;
+    color: black;
+}
